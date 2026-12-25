@@ -1,0 +1,114 @@
+{
+  "fs": 8000,
+  "n_samples": 32768,
+  "n_taps": 16,
+  "snr_in_db": -11.76,
+  "variants": {
+    "conv": {
+      "snr_all": 6.21,
+      "snr_ss": 14.93,
+      "snr_improvement_ss": 25.14,
+      "converge_s": 0.635,
+      "latency_cycles": 7,
+      "W": 16,
+      "WW": 24,
+      "FW": 22,
+      "MU_SH": 6,
+      "sign_error": 0,
+      "desc": "Conventional: 16-bit data / 24-bit weights, standard LMS"
+    },
+    "rp": {
+      "snr_all": 6.02,
+      "snr_ss": 14.1,
+      "snr_improvement_ss": 24.31,
+      "converge_s": 0.613,
+      "latency_cycles": 7,
+      "W": 10,
+      "WW": 18,
+      "FW": 16,
+      "MU_SH": 6,
+      "sign_error": 0,
+      "desc": "Reduced precision: 10-bit data / 18-bit weights, standard LMS"
+    },
+    "se": {
+      "snr_all": 6.48,
+      "snr_ss": 15.89,
+      "snr_improvement_ss": 26.1,
+      "converge_s": 0.385,
+      "latency_cycles": 7,
+      "W": 16,
+      "WW": 24,
+      "FW": 22,
+      "MU_SH": 9,
+      "sign_error": 1,
+      "desc": "Sign-error LMS: 16/24-bit, no update multipliers"
+    },
+    "rp_se": {
+      "snr_all": 6.4,
+      "snr_ss": 15.85,
+      "snr_improvement_ss": 26.06,
+      "converge_s": 0.385,
+      "latency_cycles": 7,
+      "W": 10,
+      "WW": 18,
+      "FW": 16,
+      "MU_SH": 9,
+      "sign_error": 1,
+      "desc": "Optimized: reduced precision + sign-error LMS"
+    }
+  },
+  "float": {
+    "snr_all": 6.21,
+    "snr_ss": 14.94
+  },
+  "sweep": {
+    "W_axis": [
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "WW_axis": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24
+    ],
+    "std_vs_W": [
+      9.92,
+      14.1,
+      14.82,
+      14.92,
+      14.93
+    ],
+    "std_vs_WW": [
+      -12.89,
+      -1.08,
+      9.28,
+      14.07,
+      14.82,
+      14.92,
+      14.93
+    ],
+    "se_vs_W": [
+      14.08,
+      15.85,
+      15.89,
+      15.91,
+      15.89
+    ],
+    "se_vs_WW": [
+      -25.19,
+      6.83,
+      14.65,
+      15.75,
+      15.83,
+      15.88,
+      15.89
+    ]
+  }
+}
