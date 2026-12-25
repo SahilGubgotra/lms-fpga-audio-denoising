@@ -1,0 +1,25 @@
+# Vivado / simulator outputs
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+*.wdb
+*.saif
+*.fsdb
+*.vcd
+.Xil/
+xsim.dir/
+vivado/reports/
+vivado/*_proj/
+fpga_demo/*_proj/
+sim/*.vvp
+sim/a.out
+# ASIC flow outputs
+asic/work/
+asic/reports/
+# Python / MATLAB
+__pycache__/
+*.pyc
+*.asv
+.DS_Store
